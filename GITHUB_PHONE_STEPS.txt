@@ -1,0 +1,13 @@
+PHONE GITHUB STEPS
+
+1. Extract the StudyOS ZIP on your phone.
+2. In GitHub, open your StudyOS-v5 repository.
+3. Open Add file -> Upload files.
+4. Upload the files/folders INSIDE the extracted StudyOS folder. Do not upload the ZIP as one file.
+5. Commit changes to main.
+6. Open Actions -> Build StudyOS APK.
+7. Wait for the green Success result.
+8. Open the run -> Artifacts -> StudyOS-debug-apk.
+9. Download the artifact ZIP, extract it, then install app-debug.apk.
+
+IMPORTANT: The repository should have .github, app, build.gradle, gradle.properties, settings.gradle at its root.
